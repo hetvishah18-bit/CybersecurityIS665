@@ -1,0 +1,42 @@
+{
+  "all_columns": {
+    "share_of_malware_push_from_out_of_range_columns": 0.5010786056518555,
+    "share_of_malware_push_from_injected_code_columns": 0.11108660697937012,
+    "top_columns_pushing_to_malware": {
+      "svc_driver_frac": 5.103,
+      "handles_key_frac": 1.187,
+      "malfind.commitCharge": 1.011,
+      "svcscan.nservices": 0.818,
+      "pslist.avg_handlers": 0.736,
+      "svcscan.shared_process_services": 0.375
+    },
+    "top_columns_outside_range": {
+      "svc_driver_frac": true,
+      "handles_key_frac": false,
+      "malfind.commitCharge": false,
+      "svcscan.nservices": false,
+      "pslist.avg_handlers": false,
+      "svcscan.shared_process_services": false
+    }
+  },
+  "process_only": {
+    "share_of_malware_push_from_out_of_range_columns": 0.09247851371765137,
+    "share_of_malware_push_from_injected_code_columns": 0.1926770955324173,
+    "top_columns_pushing_to_malware": {
+      "pslist.avg_handlers": 2.507,
+      "malfind.commitCharge": 1.634,
+      "handles_key_frac": 1.326,
+      "handles.nevent": 0.883,
+      "ldrmodules.not_in_load_avg": 0.721,
+      "handles.nsection": 0.708
+    },
+    "top_columns_outside_range": {
+      "pslist.avg_handlers": false,
+      "malfind.commitCharge": false,
+      "handles_key_frac": false,
+      "handles.nevent": false,
+      "ldrmodules.not_in_load_avg": true,
+      "handles.nsection": false
+    }
+  }
+}

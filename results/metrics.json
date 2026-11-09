@@ -1,0 +1,193 @@
+{
+  "split_a": {
+    "accuracy": 0.9997687593941497,
+    "precision": 0.999765478424015,
+    "recall": 0.999765478424015,
+    "f1": 0.999765478424015,
+    "false_alarm_rate": 0.00022805017103762827,
+    "roc_auc": 0.9999467847279122,
+    "pr_auc": 0.9999555721360973,
+    "tn": 4384,
+    "fp": 1,
+    "fn": 1,
+    "tp": 4263,
+    "brier": 0.00027785329354024625,
+    "ece": 0.000755410929890704,
+    "range_95": {
+      "recall": [
+        0.9992840009617171,
+        1.0
+      ],
+      "false_alarm_rate": [
+        0.0,
+        0.0006854009595613434
+      ],
+      "f1": [
+        0.9994122205804047,
+        1.0
+      ],
+      "pr_auc": [
+        0.9998609664855859,
+        1.0
+      ]
+    },
+    "n_train": 40362,
+    "n_val": 8649,
+    "missed_by_type": {
+      "Ransomware": 1
+    },
+    "missed_by_family": {
+      "Ransomware-Shade": 1
+    },
+    "top_columns": {
+      "modules.nmodules": 3.65,
+      "svcscan.process_services": -3.378,
+      "svc_driver_frac": 3.261
+    },
+    "type_accuracy": 0.5143058161350844,
+    "type_guessing_accuracy": 0.3402908067542214
+  },
+  "split_b": {
+    "accuracy": 0.9981481481481481,
+    "precision": 0.999829293274155,
+    "recall": 0.9969361702127659,
+    "f1": 0.9983806358135174,
+    "false_alarm_rate": 0.00022805017103762827,
+    "roc_auc": 0.9995704505203911,
+    "pr_auc": 0.9997262688015451,
+    "tn": 4384,
+    "fp": 1,
+    "fn": 18,
+    "tp": 5857,
+    "brier": 0.0017589151111221215,
+    "ece": 0.0016588157180053302,
+    "range_95": {
+      "recall": [
+        0.9927583405969229,
+        0.9996638984441122
+      ],
+      "false_alarm_rate": [
+        0.0,
+        0.0006883714581438462
+      ],
+      "f1": [
+        0.9962109047115069,
+        0.9997576753658778
+      ],
+      "pr_auc": [
+        0.9992198941885235,
+        0.9999993650519473
+      ]
+    },
+    "n_train": 38085,
+    "n_val": 10260,
+    "missed_by_type": {
+      "Trojan": 10,
+      "Ransomware": 5,
+      "Spyware": 3
+    },
+    "missed_by_family": {
+      "Trojan-Emotet": 10,
+      "Ransomware-Shade": 5,
+      "Spyware-CWS": 3
+    },
+    "top_columns": {
+      "modules.nmodules": 3.247,
+      "svc_driver_frac": 2.995,
+      "svcscan.process_services": -2.793
+    },
+    "type_accuracy": 0.3603404255319149,
+    "type_guessing_accuracy": 0.33514893617021274
+  },
+  "leave_one_family_out": {
+    "accuracy": 0.997972903092357,
+    "precision": 0.9994024499551838,
+    "recall": 0.9964253798033958,
+    "f1": 0.9979116945107399,
+    "false_alarm_rate": 0.0005634709812444659,
+    "roc_auc": 0.999811874895473,
+    "pr_auc": 0.999840735714365,
+    "tn": 24832,
+    "fp": 14,
+    "fn": 84,
+    "tp": 23415,
+    "brier": 0.0017882454888057022,
+    "ece": 0.0015061837935752523,
+    "range_95": {
+      "recall": [
+        0.9938976414750882,
+        0.998450260691016
+      ],
+      "false_alarm_rate": [
+        0.00028227686746831406,
+        0.0008475090667979074
+      ],
+      "f1": [
+        0.9966004200322524,
+        0.998907490586958
+      ],
+      "pr_auc": [
+        0.9997025070016594,
+        0.9999527158346903
+      ]
+    },
+    "recall_by_family": {
+      "Ransomware-Ako": {
+        "recall": 1.0,
+        "n": 1999
+      },
+      "Ransomware-Maze": {
+        "recall": 0.999429874572406,
+        "n": 1754
+      },
+      "Ransomware-Pysa": {
+        "recall": 1.0,
+        "n": 1628
+      },
+      "Ransomware-Shade": {
+        "recall": 0.9976448422044277,
+        "n": 2123
+      },
+      "Spyware-180solutions": {
+        "recall": 0.9994815966822188,
+        "n": 1929
+      },
+      "Spyware-CWS": {
+        "recall": 0.9984763839512443,
+        "n": 1969
+      },
+      "Spyware-Gator": {
+        "recall": 1.0,
+        "n": 1990
+      },
+      "Spyware-Transponder": {
+        "recall": 0.9744020142677298,
+        "n": 2383
+      },
+      "Trojan-Emotet": {
+        "recall": 0.9927089175546832,
+        "n": 1783
+      },
+      "Trojan-Refroso": {
+        "recall": 1.0,
+        "n": 1996
+      },
+      "Trojan-Scar": {
+        "recall": 1.0,
+        "n": 1999
+      },
+      "Trojan-Zeus": {
+        "recall": 1.0,
+        "n": 1946
+      }
+    }
+  },
+  "goals": {
+    "recall_goal": 0.8,
+    "false_alarm_goal": 0.1,
+    "type_accuracy_goal": 0.8,
+    "recall_met": true,
+    "false_alarm_met": true,
+    "type_accuracy_met": false
+  }
+}

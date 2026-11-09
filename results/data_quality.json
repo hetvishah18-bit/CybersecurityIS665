@@ -1,0 +1,69 @@
+{
+  "filename": "Obfuscated-MalMem2022.csv",
+  "n_rows": 58596,
+  "n_raw_columns": 57,
+  "n_features": 55,
+  "missing_cells": 0,
+  "infinite_cells": 0,
+  "negative_cells": 0,
+  "duplicate_rows": 569,
+  "duplicate_pct": 0.9710560447812138,
+  "duplicates_by_type": {
+    "Ransomware": 268,
+    "Spyware": 223,
+    "Benign": 67,
+    "Trojan": 11
+  },
+  "contradicting_rows": 0,
+  "constant_columns": [
+    "pslist.nprocs64bit",
+    "handles.nport",
+    "svcscan.interactive_process_services"
+  ],
+  "almost_constant_columns": [
+    "psxview.not_in_eprocess_pool",
+    "svcscan.fs_drivers",
+    "callbacks.nanonymous",
+    "callbacks.ngeneric"
+  ],
+  "outlier_median_pct": 1.8192368079732406,
+  "columns_over_5pct_outliers": 18,
+  "very_lopsided_columns": 35,
+  "n_safe": 29298,
+  "n_malware": 29298,
+  "malware_pct": 50.0,
+  "type_counts": {
+    "Benign": 29298,
+    "Spyware": 10020,
+    "Ransomware": 9791,
+    "Trojan": 9487
+  },
+  "label_disagreements": 0,
+  "samples_with_two_families": 19,
+  "rows_with_two_families": 366,
+  "families_per_type": {
+    "Ransomware": 5,
+    "Spyware": 5,
+    "Trojan": 5
+  },
+  "n_families": 15,
+  "biggest_family_pct": 8.225817461942794,
+  "n_category_names": 28346,
+  "malware_samples": 3274,
+  "dumps_per_sample_min": 1,
+  "dumps_per_sample_median": 10.0,
+  "dumps_per_sample_max": 20,
+  "within_sample_variation_pct": 37.7057959572901,
+  "near_copy_pairs": 16,
+  "best_columns": {
+    "dlllist.avg_dlls_per_proc": 0.9974687880488814,
+    "svcscan.nservices": 0.9965179401233686,
+    "svcscan.shared_process_services": 0.994657645281129,
+    "svcscan.kernel_drivers": 0.9943044473482643,
+    "handles.avg_handles_per_proc": 0.9928615067119484,
+    "pslist.avg_handlers": 0.9922022389702831
+  },
+  "best_auc": 0.9974687880488814,
+  "columns_auc_over_95": 21,
+  "has_time_column": false
+}

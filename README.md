@@ -5,7 +5,7 @@
 2. Download the CIC-MalMem-2022 CSV from Kaggle and put it in `data/` (name: `Obfuscated-MalMem2022.csv`).
 3. Run everything:  `python run_all.py`   (or run the steps one by one)
 
-## The 5 steps (each file is short and has comments)
+## The steps (each file is short and has comments)
 | File | What it does |
 |---|---|
 | `helpers.py` | Small shared functions (load data, read the Category text, make 7 ratio columns) |
@@ -13,6 +13,28 @@
 | `step2_explore_data.py` | Two charts (class balance, best columns) |
 | `step3_prepare_and_split.py` | Cleaning, new columns, Split A (random) and Split B (hide whole malware families) |
 | `step4_logistic_regression.py` | Trains logistic regression; recall, precision, false alarms, PR-AUC, 95% ranges, calibration, per-family recall |
+| `eval_tools.py` | Shared model builders (LogReg / Random Forest / XGBoost), scoring, grouped bootstrap, leave-one-family-out |
+| `step5_compare_models.py` | Deliverable 3: tunes and compares the 3 models (Split A, Split B, leave-one-family-out), cut-off tuning, malware-type naming under 3 designs |
+| `step6_error_analysis.py` | Missed malware and false alarms; how many dumps show injected-code signs; lab side-effect check |
+| `step7_generalization.py` | Opens the locked Split B test ONCE; hides a whole malware type; process-level columns only |
+| `step8_adversarial.py` | Mimicry evasion attack on process-level columns + adversarial-training defense |
+| `step9_shap_stability.py` | TreeSHAP on 5 re-trained XGBoost models; rank stability |
+| `step10_error_figure.py` | Error-analysis figure |
+
+| `step11_external_extract.py` | EXTERNAL test: rebuilds the 55 CIC columns from outside memory images with Volatility 2.6.1 (Python 2.7) |
+| `step12_external_test.py` | Scores the outside images with the frozen models (recall + exact 95% range, out-of-range check) |
+| `step12b_external_explain.py` | SHAP on the outside images: which columns pushed them toward "malware" |
+
+
+### External test (not part of run_all.py, needs Python 2.7 + Volatility 2)
+1. Get the 9 public infected Windows XP images: `cridexmemdump.zip` (https://github.com/Divinemonk/memory_forensics_with_volatility/releases) and the `*.vmem.zip` files in https://github.com/mgoffin/malwarecookbook (chapters 15-17; zip password `infected`). Put the `.vmem` files in one folder. These are memory snapshots only; nothing is executed.
+2. Python 2.7 (e.g. `micromamba create -p ./py27 -c conda-forge python=2.7.15 pip`), then `./py27/bin/python -m pip install distorm3==3.4.4 pycryptodome==3.9.9`, and `git clone https://github.com/volatilityfoundation/volatility.git`.
+3. `python step11_external_extract.py --images IMG_FOLDER --vol2 volatility/vol.py --py2 ./py27/bin/python`
+4. `python step12_external_test.py` then `python step12b_external_explain.py`
+
+**Planned:** adding clean (uninfected) dumps so a false alarm rate can be measured on outside data (see the report, Section 9).
+
+Steps 5 and 7 take about 10 minutes each on a 2-core laptop (Random Forest grid).
 
 
 ## Words you need

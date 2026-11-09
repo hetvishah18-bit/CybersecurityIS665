@@ -1,0 +1,85 @@
+{
+  "rows_in": 58596,
+  "missing_cells_filled": 0,
+  "negative_cells_fixed": 0,
+  "duplicates_removed": 569,
+  "contradicting_rows_removed": 0,
+  "confusing_samples_removed": 19,
+  "confusing_rows_removed": 366,
+  "constant_columns_removed": [
+    "pslist.nprocs64bit",
+    "handles.nport",
+    "svcscan.interactive_process_services"
+  ],
+  "new_columns": [
+    [
+      "inj_per_proc",
+      "malfind.ninjections / pslist.nproc"
+    ],
+    [
+      "hidden_dll_ratio",
+      "ldrmodules.not_in_load / dlllist.ndlls"
+    ],
+    [
+      "handles_file_frac",
+      "handles.nfile / handles.nhandles"
+    ],
+    [
+      "handles_mutant_frac",
+      "handles.nmutant / handles.nhandles"
+    ],
+    [
+      "handles_key_frac",
+      "handles.nkey / handles.nhandles"
+    ],
+    [
+      "psxview_hidden_per_proc",
+      "sum(psxview.not_in_*) / pslist.nproc"
+    ],
+    [
+      "svc_driver_frac",
+      "(svcscan.kernel_drivers + svcscan.fs_drivers) / svcscan.nservices"
+    ]
+  ],
+  "rows_out": 57661,
+  "held_out_families": {
+    "val": [
+      "Ransomware-Shade",
+      "Spyware-CWS",
+      "Trojan-Emotet"
+    ],
+    "test": [
+      "Ransomware-Conti",
+      "Spyware-TIBS",
+      "Trojan-Reconyc"
+    ]
+  },
+  "split_a_sizes": {
+    "train": 40362,
+    "test": 8650,
+    "val": 8649
+  },
+  "split_b_sizes": {
+    "train": 38085,
+    "val": 10260,
+    "test": 9316
+  },
+  "split_a_shared_sample_pct": 98.19418386491557,
+  "split_b_shared_sample_pct": 0.0,
+  "near_copy_columns_removed": [
+    "handles.avg_handles_per_proc",
+    "ldrmodules.not_in_init",
+    "ldrmodules.not_in_mem",
+    "ldrmodules.not_in_mem_avg",
+    "malfind.protection",
+    "psxview.not_in_pspcid_list",
+    "psxview.not_in_csrss_handles",
+    "psxview.not_in_session",
+    "psxview.not_in_deskthrd",
+    "psxview.not_in_pspcid_list_false_avg",
+    "psxview.not_in_csrss_handles_false_avg",
+    "psxview.not_in_session_false_avg",
+    "inj_per_proc"
+  ],
+  "columns_left": 46
+}

@@ -1,0 +1,70 @@
+{
+  "spearman_mean": 0.8337789998090386,
+  "spearman_min": 0.7617873172364119,
+  "top10_jaccard_mean": 0.6067266067266068,
+  "top10_jaccard_min": 0.42857142857142855,
+  "top10": [
+    "svc_driver_frac",
+    "pslist.avg_handlers",
+    "svcscan.nservices",
+    "dlllist.avg_dlls_per_proc",
+    "handles_key_frac",
+    "handles.nevent",
+    "handles.nthread",
+    "pslist.nppid",
+    "pslist.avg_threads",
+    "svcscan.shared_process_services"
+  ],
+  "top10_runs_present": {
+    "svc_driver_frac": 5,
+    "pslist.avg_handlers": 5,
+    "svcscan.nservices": 5,
+    "dlllist.avg_dlls_per_proc": 5,
+    "handles_key_frac": 5,
+    "handles.nevent": 5,
+    "handles.nthread": 3,
+    "pslist.nppid": 2,
+    "pslist.avg_threads": 4,
+    "svcscan.shared_process_services": 3
+  },
+  "top10_mean_abs_shap": {
+    "svc_driver_frac": 4.9141998291015625,
+    "pslist.avg_handlers": 1.0504000186920166,
+    "svcscan.nservices": 0.8956999778747559,
+    "dlllist.avg_dlls_per_proc": 0.8090999722480774,
+    "handles_key_frac": 0.7312999963760376,
+    "handles.nevent": 0.6740999817848206,
+    "handles.nthread": 0.5170999765396118,
+    "pslist.nppid": 0.39169999957084656,
+    "pslist.avg_threads": 0.38029998540878296,
+    "svcscan.shared_process_services": 0.290800005197525
+  },
+  "top10_share_machine_level": 0.3,
+  "shap_share_machine_level": 0.4645947813987732,
+  "logreg_top10": [
+    "modules.nmodules",
+    "svc_driver_frac",
+    "svcscan.process_services",
+    "pslist.avg_threads",
+    "callbacks.ngeneric",
+    "handles_mutant_frac",
+    "handles.nthread",
+    "handles.nmutant",
+    "ldrmodules.not_in_load",
+    "malfind.commitCharge"
+  ],
+  "rf_top10": [
+    "svcscan.nservices",
+    "svc_driver_frac",
+    "svcscan.shared_process_services",
+    "svcscan.kernel_drivers",
+    "pslist.avg_handlers",
+    "dlllist.avg_dlls_per_proc",
+    "handles.nkey",
+    "handles.nevent",
+    "handles.nmutant",
+    "handles.nsection"
+  ],
+  "overlap_shap_logreg_top10": 3,
+  "overlap_shap_rf_top10": 6
+}

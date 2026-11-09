@@ -1,0 +1,249 @@
+{
+  "n_images": 9,
+  "images": [
+    {
+      "image": "be2",
+      "profile": "WinXPSP2x86",
+      "malware": "BlackEnergy 2 (rootkit / DDoS trojan)",
+      "closest_cic_type": "Trojan"
+    },
+    {
+      "image": "coreflood",
+      "profile": "WinXPSP2x86",
+      "malware": "CoreFlood (botnet trojan, spyware)",
+      "closest_cic_type": "Spyware"
+    },
+    {
+      "image": "cridex",
+      "profile": "WinXPSP2x86",
+      "malware": "Cridex (banking trojan / worm)",
+      "closest_cic_type": "Trojan"
+    },
+    {
+      "image": "laqma",
+      "profile": "WinXPSP2x86",
+      "malware": "Laqma (trojan with rootkit)",
+      "closest_cic_type": "Trojan"
+    },
+    {
+      "image": "prolaco",
+      "profile": "WinXPSP2x86",
+      "malware": "Prolaco (worm / trojan)",
+      "closest_cic_type": "Trojan"
+    },
+    {
+      "image": "sality",
+      "profile": "WinXPSP2x86",
+      "malware": "Sality (file-infecting virus, injects code)",
+      "closest_cic_type": "Trojan"
+    },
+    {
+      "image": "silentbanker",
+      "profile": "WinXPSP2x86",
+      "malware": "SilentBanker (banking trojan)",
+      "closest_cic_type": "Trojan"
+    },
+    {
+      "image": "tigger",
+      "profile": "WinXPSP2x86",
+      "malware": "Tigger (data-stealing trojan with rootkit)",
+      "closest_cic_type": "Spyware"
+    },
+    {
+      "image": "zeus",
+      "profile": "WinXPSP2x86",
+      "malware": "Zeus (banking trojan, spyware)",
+      "closest_cic_type": "Spyware"
+    }
+  ],
+  "columns_outside_cic_range_per_image": {
+    "be2": 8,
+    "coreflood": 7,
+    "cridex": 12,
+    "laqma": 9,
+    "prolaco": 8,
+    "sality": 8,
+    "silentbanker": 8,
+    "tigger": 8,
+    "zeus": 9
+  },
+  "share_of_columns_outside_range": 0.1859903381642512,
+  "profile_compare": {
+    "pslist.nproc": {
+      "CIC_safe_median": 42.0,
+      "CIC_malware_median": 40.0,
+      "external_median": 25.0
+    },
+    "dlllist.avg_dlls_per_proc": {
+      "CIC_safe_median": 49.606,
+      "CIC_malware_median": 38.841,
+      "external_median": 45.217
+    },
+    "handles.nhandles": {
+      "CIC_safe_median": 12186.0,
+      "CIC_malware_median": 8465.0,
+      "external_median": 5626.0
+    },
+    "malfind.ninjections": {
+      "CIC_safe_median": 4.0,
+      "CIC_malware_median": 3.0,
+      "external_median": 9.0
+    },
+    "ldrmodules.not_in_load": {
+      "CIC_safe_median": 74.0,
+      "CIC_malware_median": 46.0,
+      "external_median": 3.0
+    },
+    "psxview.not_in_pslist": {
+      "CIC_safe_median": 0.0,
+      "CIC_malware_median": 1.0,
+      "external_median": 1.0
+    },
+    "svcscan.nservices": {
+      "CIC_safe_median": 395.0,
+      "CIC_malware_median": 389.0,
+      "external_median": 254.0
+    },
+    "svc_driver_frac": {
+      "CIC_safe_median": 0.628,
+      "CIC_malware_median": 0.635,
+      "external_median": 0.669
+    },
+    "modules.nmodules": {
+      "CIC_safe_median": 138.0,
+      "CIC_malware_median": 138.0,
+      "external_median": 119.0
+    },
+    "callbacks.ncallbacks": {
+      "CIC_safe_median": 88.0,
+      "CIC_malware_median": 87.0,
+      "external_median": 27.0
+    }
+  },
+  "results": {
+    "all_columns": {
+      "LogReg": {
+        "flagged": 9,
+        "recall": 1.0,
+        "range_95": [
+          0.6637328831200572,
+          1.0
+        ],
+        "flagged_at_tuned_cutoff": 9,
+        "prob_by_image": {
+          "be2": 1.0,
+          "coreflood": 1.0,
+          "cridex": 1.0,
+          "laqma": 1.0,
+          "prolaco": 1.0,
+          "sality": 1.0,
+          "silentbanker": 1.0,
+          "tigger": 1.0,
+          "zeus": 1.0
+        }
+      },
+      "RandomForest": {
+        "flagged": 9,
+        "recall": 1.0,
+        "range_95": [
+          0.6637328831200572,
+          1.0
+        ],
+        "flagged_at_tuned_cutoff": 9,
+        "prob_by_image": {
+          "be2": 0.9174,
+          "coreflood": 0.9014,
+          "cridex": 0.8925,
+          "laqma": 0.8778,
+          "prolaco": 0.9375,
+          "sality": 0.8691,
+          "silentbanker": 0.9146,
+          "tigger": 0.882,
+          "zeus": 0.8659
+        }
+      },
+      "XGBoost": {
+        "flagged": 9,
+        "recall": 1.0,
+        "range_95": [
+          0.6637328831200572,
+          1.0
+        ],
+        "flagged_at_tuned_cutoff": 9,
+        "prob_by_image": {
+          "be2": 0.9998999834060669,
+          "coreflood": 0.9998999834060669,
+          "cridex": 0.9998999834060669,
+          "laqma": 0.9998000264167786,
+          "prolaco": 0.9998999834060669,
+          "sality": 0.9998999834060669,
+          "silentbanker": 0.9998999834060669,
+          "tigger": 0.9998000264167786,
+          "zeus": 0.9998000264167786
+        }
+      }
+    },
+    "process_only": {
+      "LogReg": {
+        "flagged": 9,
+        "recall": 1.0,
+        "range_95": [
+          0.6637328831200572,
+          1.0
+        ],
+        "flagged_at_tuned_cutoff": 9,
+        "prob_by_image": {
+          "be2": 1.0,
+          "coreflood": 1.0,
+          "cridex": 1.0,
+          "laqma": 1.0,
+          "prolaco": 1.0,
+          "sality": 1.0,
+          "silentbanker": 1.0,
+          "tigger": 1.0,
+          "zeus": 1.0
+        }
+      },
+      "RandomForest": {
+        "flagged": 9,
+        "recall": 1.0,
+        "range_95": [
+          0.6637328831200572,
+          1.0
+        ],
+        "flagged_at_tuned_cutoff": 9,
+        "prob_by_image": {
+          "be2": 0.7286,
+          "coreflood": 0.7419,
+          "cridex": 0.557,
+          "laqma": 0.6663,
+          "prolaco": 0.7235,
+          "sality": 0.5526,
+          "silentbanker": 0.6769,
+          "tigger": 0.6016,
+          "zeus": 0.5741
+        }
+      },
+      "XGBoost": {
+        "flagged": 8,
+        "recall": 0.8888888888888888,
+        "range_95": [
+          0.517503485082663,
+          0.9971908632534008
+        ],
+        "flagged_at_tuned_cutoff": 9,
+        "prob_by_image": {
+          "be2": 0.9979000091552734,
+          "coreflood": 0.9818000197410583,
+          "cridex": 0.7513999938964844,
+          "laqma": 0.9692999720573425,
+          "prolaco": 0.1704999953508377,
+          "sality": 0.9915000200271606,
+          "silentbanker": 0.972599983215332,
+          "tigger": 0.9430000185966492,
+          "zeus": 0.9408000111579895
+        }
+      }
+    }
+  }
+}

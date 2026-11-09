@@ -1,0 +1,32 @@
+{
+  "best_columns": {
+    "dlllist.avg_dlls_per_proc": {
+      "auc": 0.9974687880488814,
+      "median_safe": 49.60537843,
+      "median_malware": 38.84090909,
+      "most_common_value_share_safe": 0.037340432794047376,
+      "most_common_value_share_malware": 0.028466106901494984
+    },
+    "svcscan.nservices": {
+      "auc": 0.9965179401233686,
+      "median_safe": 395.0,
+      "median_malware": 389.0,
+      "most_common_value_share_safe": 0.7342139395180558,
+      "most_common_value_share_malware": 0.9298245614035088
+    },
+    "svcscan.shared_process_services": {
+      "auc": 0.994657645281129,
+      "median_safe": 118.0,
+      "median_malware": 116.0,
+      "most_common_value_share_safe": 0.993924499965868,
+      "most_common_value_share_malware": 0.9304389378114547
+    },
+    "svcscan.kernel_drivers": {
+      "auc": 0.9943044473482643,
+      "median_safe": 222.0,
+      "median_malware": 221.0,
+      "most_common_value_share_safe": 0.993924499965868,
+      "most_common_value_share_malware": 0.9327599153525838
+    }
+  }
+}

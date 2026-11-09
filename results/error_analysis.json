@@ -1,0 +1,251 @@
+{
+  "LogReg": {
+    "n_fn": 81,
+    "n_fp": 21,
+    "fn_by_family": {
+      "Spyware-Transponder": 60,
+      "Trojan-Emotet": 10,
+      "Ransomware-Shade": 5,
+      "Ransomware-Maze": 2,
+      "Spyware-CWS": 2,
+      "Ransomware-Pysa": 1,
+      "Spyware-180solutions": 1
+    },
+    "fn_samples": 16,
+    "fn_prob_median": 0.038401704860686635,
+    "fp_prob_median": 0.9475695928487444,
+    "profile_median": {
+      "missed_malware": {
+        "malfind.ninjections": 7.0,
+        "malfind.commitCharge": 39.0,
+        "ldrmodules.not_in_load": 65.0,
+        "psxview.not_in_pslist": 0.0,
+        "pslist.nproc": 45.0,
+        "dlllist.avg_dlls_per_proc": 42.74,
+        "handles.nhandles": 10653.0,
+        "svcscan.nservices": 392.0,
+        "svcscan.kernel_drivers": 222.0,
+        "callbacks.ncallbacks": 88.0
+      },
+      "caught_malware": {
+        "malfind.ninjections": 3.0,
+        "malfind.commitCharge": 3.0,
+        "ldrmodules.not_in_load": 46.0,
+        "psxview.not_in_pslist": 1.0,
+        "pslist.nproc": 40.0,
+        "dlllist.avg_dlls_per_proc": 38.84,
+        "handles.nhandles": 8462.0,
+        "svcscan.nservices": 389.0,
+        "svcscan.kernel_drivers": 221.0,
+        "callbacks.ncallbacks": 87.0
+      },
+      "false_alarm_safe": {
+        "malfind.ninjections": 3.0,
+        "malfind.commitCharge": 3.0,
+        "ldrmodules.not_in_load": 57.0,
+        "psxview.not_in_pslist": 3.0,
+        "pslist.nproc": 46.0,
+        "dlllist.avg_dlls_per_proc": 39.9,
+        "handles.nhandles": 9996.0,
+        "svcscan.nservices": 389.0,
+        "svcscan.kernel_drivers": 221.0,
+        "callbacks.ncallbacks": 87.0
+      },
+      "normal_safe": {
+        "malfind.ninjections": 4.0,
+        "malfind.commitCharge": 5.0,
+        "ldrmodules.not_in_load": 74.0,
+        "psxview.not_in_pslist": 0.0,
+        "pslist.nproc": 42.0,
+        "dlllist.avg_dlls_per_proc": 49.61,
+        "handles.nhandles": 12187.0,
+        "svcscan.nservices": 395.0,
+        "svcscan.kernel_drivers": 222.0,
+        "callbacks.ncallbacks": 88.0
+      }
+    },
+    "fn_share_nservices_like_safe": 0.0,
+    "caught_share_nservices_like_safe": 0.0,
+    "fp_share_nservices_like_malware": 0.9047619047619048
+  },
+  "RandomForest": {
+    "n_fn": 60,
+    "n_fp": 4,
+    "fn_by_family": {
+      "Spyware-Transponder": 60
+    },
+    "fn_samples": 6,
+    "fn_prob_median": 0.006666666666666667,
+    "fp_prob_median": 0.7837908357981886,
+    "profile_median": {
+      "missed_malware": {
+        "malfind.ninjections": 7.0,
+        "malfind.commitCharge": 39.0,
+        "ldrmodules.not_in_load": 66.0,
+        "psxview.not_in_pslist": 0.5,
+        "pslist.nproc": 45.0,
+        "dlllist.avg_dlls_per_proc": 43.05,
+        "handles.nhandles": 10746.5,
+        "svcscan.nservices": 392.0,
+        "svcscan.kernel_drivers": 222.0,
+        "callbacks.ncallbacks": 88.0
+      },
+      "caught_malware": {
+        "malfind.ninjections": 3.0,
+        "malfind.commitCharge": 3.0,
+        "ldrmodules.not_in_load": 46.0,
+        "psxview.not_in_pslist": 1.0,
+        "pslist.nproc": 40.0,
+        "dlllist.avg_dlls_per_proc": 38.84,
+        "handles.nhandles": 8462.0,
+        "svcscan.nservices": 389.0,
+        "svcscan.kernel_drivers": 221.0,
+        "callbacks.ncallbacks": 87.0
+      },
+      "false_alarm_safe": {
+        "malfind.ninjections": 4.5,
+        "malfind.commitCharge": 19.5,
+        "ldrmodules.not_in_load": 54.0,
+        "psxview.not_in_pslist": 2.0,
+        "pslist.nproc": 43.5,
+        "dlllist.avg_dlls_per_proc": 39.98,
+        "handles.nhandles": 9129.5,
+        "svcscan.nservices": 389.5,
+        "svcscan.kernel_drivers": 221.0,
+        "callbacks.ncallbacks": 87.0
+      },
+      "normal_safe": {
+        "malfind.ninjections": 4.0,
+        "malfind.commitCharge": 5.0,
+        "ldrmodules.not_in_load": 74.0,
+        "psxview.not_in_pslist": 0.0,
+        "pslist.nproc": 42.0,
+        "dlllist.avg_dlls_per_proc": 49.61,
+        "handles.nhandles": 12186.0,
+        "svcscan.nservices": 395.0,
+        "svcscan.kernel_drivers": 222.0,
+        "callbacks.ncallbacks": 88.0
+      }
+    },
+    "fn_share_nservices_like_safe": 0.0,
+    "caught_share_nservices_like_safe": 0.0,
+    "fp_share_nservices_like_malware": 0.75
+  },
+  "XGBoost": {
+    "n_fn": 62,
+    "n_fp": 3,
+    "fn_by_family": {
+      "Spyware-Transponder": 60,
+      "Ransomware-Pysa": 1,
+      "Trojan-Refroso": 1
+    },
+    "fn_samples": 8,
+    "fn_prob_median": 2.2686779630021192e-05,
+    "fp_prob_median": 0.9998866319656372,
+    "profile_median": {
+      "missed_malware": {
+        "malfind.ninjections": 7.0,
+        "malfind.commitCharge": 39.0,
+        "ldrmodules.not_in_load": 66.0,
+        "psxview.not_in_pslist": 0.0,
+        "pslist.nproc": 45.0,
+        "dlllist.avg_dlls_per_proc": 43.05,
+        "handles.nhandles": 10746.5,
+        "svcscan.nservices": 392.0,
+        "svcscan.kernel_drivers": 222.0,
+        "callbacks.ncallbacks": 88.0
+      },
+      "caught_malware": {
+        "malfind.ninjections": 3.0,
+        "malfind.commitCharge": 3.0,
+        "ldrmodules.not_in_load": 46.0,
+        "psxview.not_in_pslist": 1.0,
+        "pslist.nproc": 40.0,
+        "dlllist.avg_dlls_per_proc": 38.84,
+        "handles.nhandles": 8462.0,
+        "svcscan.nservices": 389.0,
+        "svcscan.kernel_drivers": 221.0,
+        "callbacks.ncallbacks": 87.0
+      },
+      "false_alarm_safe": {
+        "malfind.ninjections": 4.0,
+        "malfind.commitCharge": 18.0,
+        "ldrmodules.not_in_load": 54.0,
+        "psxview.not_in_pslist": 2.0,
+        "pslist.nproc": 45.0,
+        "dlllist.avg_dlls_per_proc": 38.94,
+        "handles.nhandles": 9129.0,
+        "svcscan.nservices": 389.0,
+        "svcscan.kernel_drivers": 221.0,
+        "callbacks.ncallbacks": 87.0
+      },
+      "normal_safe": {
+        "malfind.ninjections": 4.0,
+        "malfind.commitCharge": 5.0,
+        "ldrmodules.not_in_load": 74.0,
+        "psxview.not_in_pslist": 0.0,
+        "pslist.nproc": 42.0,
+        "dlllist.avg_dlls_per_proc": 49.61,
+        "handles.nhandles": 12186.0,
+        "svcscan.nservices": 395.0,
+        "svcscan.kernel_drivers": 222.0,
+        "callbacks.ncallbacks": 88.0
+      }
+    },
+    "fn_share_nservices_like_safe": 0.0,
+    "caught_share_nservices_like_safe": 0.0,
+    "fp_share_nservices_like_malware": 1.0
+  },
+  "in_memory_evidence": {
+    "thresholds": {
+      "injections_safe_p99": 13.0,
+      "commit_safe_max": 88.0,
+      "hidden_safe_p99": 13.0
+    },
+    "share_by_type": {
+      "Benign": {
+        "injections_above_safe_p99": 0.009,
+        "commit_above_safe_max": 0.0,
+        "hidden_procs_above_safe_p99": 0.0026,
+        "any_strong_in_memory_sign": 0.0116
+      },
+      "Ransomware": {
+        "injections_above_safe_p99": 0.1162,
+        "commit_above_safe_max": 0.1247,
+        "hidden_procs_above_safe_p99": 0.0082,
+        "any_strong_in_memory_sign": 0.1288
+      },
+      "Spyware": {
+        "injections_above_safe_p99": 0.1473,
+        "commit_above_safe_max": 0.1654,
+        "hidden_procs_above_safe_p99": 0.0169,
+        "any_strong_in_memory_sign": 0.1672
+      },
+      "Trojan": {
+        "injections_above_safe_p99": 0.0248,
+        "commit_above_safe_max": 0.0481,
+        "hidden_procs_above_safe_p99": 0.0012,
+        "any_strong_in_memory_sign": 0.0526
+      }
+    },
+    "median_injections_by_type": {
+      "Benign": 4.0,
+      "Ransomware": 3.0,
+      "Spyware": 3.0,
+      "Trojan": 3.0
+    },
+    "median_not_in_load_by_type": {
+      "Benign": 74.0,
+      "Ransomware": 45.0,
+      "Spyware": 45.0,
+      "Trojan": 46.0
+    }
+  },
+  "lab_artifact": {
+    "nservices_mode_safe": 395,
+    "nservices_mode_malware": 389,
+    "share_safe_at_mode": 0.7339810475180459,
+    "share_malware_at_mode": 0.9298628209637707,
+    "rule_accuracy_nservices_ge_393_is_safe": 0.8719064879207783
+  }
+}

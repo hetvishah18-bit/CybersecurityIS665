@@ -1,0 +1,16 @@
+
+==========================================================================
+ 4. MISSED MALWARE - locked test dump
+==========================================================================
+ INPUT CHECK: all 46 columns inside the training range
+ VERDICT    : no alert  malware probability 0.0726   (alert cut-off 0.50)
+ WHY (6 stable SHAP columns)        value    safe typical  infected typical  push
+   svc_driver_frac                    0.633         0.628           0.635   -> safe
+   pslist.avg_handlers              228.231       289.620         208.750   -> malware
+   svcscan.nservices                392.000       395.000         389.000   -> safe
+   dlllist.avg_dlls_per_proc         42.513        49.606          38.841   -> safe
+   handles_key_frac                   0.082         0.071           0.080   -> malware
+   handles.nevent                  3100.000      4322.000        2929.000   -> malware
+ Machine-wide columns carry 51% of this explanation  -> compare with the host's own clean baseline before acting
+ GROUND TRUTH (for the demo only): Trojan-Reconyc (malware)
+ NOTE: looks like the safe machine on the stable columns; a lower cut-off would not catch it

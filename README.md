@@ -1,4 +1,4 @@
-# IS 665 Group 3 - Memory Detection in Memory Dumps
+# IS 665 Group 3 - Detecting Obfuscated Malware in Memory Dumps
 
 ## How to run
 1. Install Python packages:  `pip install -r requirements.txt`
@@ -20,11 +20,27 @@
 | `step8_adversarial.py` | Mimicry evasion attack on process-level columns + adversarial-training defense |
 | `step9_shap_stability.py` | TreeSHAP on 5 re-trained XGBoost models; rank stability |
 | `step10_error_figure.py` | Error-analysis figure |
-
 | `step11_external_extract.py` | EXTERNAL test: rebuilds the 55 CIC columns from outside memory images with Volatility 2.6.1 (Python 2.7) |
 | `step12_external_test.py` | Scores the outside images with the frozen models (recall + exact 95% range, out-of-range check) |
 | `step12b_external_explain.py` | SHAP on the outside images: which columns pushed them toward "malware" |
+| `step13_final_checks.py` | Final report: locked-test confusion matrices, speed/size of each model, OR-ensemble defense |
+| `step14_workflow_figure.py` | Monitoring and response workflow diagram |
+| `step15_eda_figure.py` | EDA figure: dumps per malware sample, injected-code signs by type |
+| `tests/test_pipeline.py` | Validation checks (no leakage between splits, clean features, scoring helpers, headline results) |
+| `MODEL_CARD.md` | Model card + AI-use disclosure |
 
+## Live demo (in-class presentation)
+After `python run_all.py`:
+```
+python demo.py --prepare      # once, about 30 seconds: trains and saves the demo models
+python demo.py                # menu: 1 caught ransomware, 2 safe, 3 false alarm, 4 missed, 5 mimicry attack, 6 external XP image
+python demo.py --all --auto   # rehearsal: every scenario, no prompts
+```
+Every alert asks the analyst to confirm, and the verdict is written to `results/demo_alert_log.csv` (feedback loop).
+Backup screenshots of every scenario: `results/demo_backup/case1.png` ... `case6.png` (re-make with `python demo_screenshots.py`).
+
+### Run the checks
+After `python run_all.py`:  `python -m pytest -q tests`  (9 checks).
 
 ### External test (not part of run_all.py, needs Python 2.7 + Volatility 2)
 1. Get the 9 public infected Windows XP images: `cridexmemdump.zip` (https://github.com/Divinemonk/memory_forensics_with_volatility/releases) and the `*.vmem.zip` files in https://github.com/mgoffin/malwarecookbook (chapters 15-17; zip password `infected`). Put the `.vmem` files in one folder. These are memory snapshots only; nothing is executed.
@@ -32,7 +48,7 @@
 3. `python step11_external_extract.py --images IMG_FOLDER --vol2 volatility/vol.py --py2 ./py27/bin/python`
 4. `python step12_external_test.py` then `python step12b_external_explain.py`
 
-**Planned:** adding clean (uninfected) dumps so a false alarm rate can be measured on outside data (see the report, Section 9).
+**Planned:** adding clean (uninfected) dumps so a false alarm rate can be measured on outside data (see the final report, Section 11).
 
 Steps 5 and 7 take about 10 minutes each on a 2-core laptop (Random Forest grid).
 

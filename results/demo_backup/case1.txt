@@ -1,0 +1,19 @@
+
+==========================================================================
+ 1. Endpoint dump - locked test family (never seen in training)
+==========================================================================
+ INPUT CHECK: all 46 columns inside the training range
+ VERDICT    : ALERT  malware probability 1.0000   (alert cut-off 0.50)
+ TYPE GUESS : Spyware 72%, Trojan 19%, Ransomware 9%   (suggestion only, 62% accurate on new families)
+ WHY (6 stable SHAP columns)        value    safe typical  infected typical  push
+   svc_driver_frac                    0.635         0.628           0.635   -> malware
+   pslist.avg_handlers              208.925       289.620         208.750   -> malware
+   svcscan.nservices                389.000       395.000         389.000   -> malware
+   dlllist.avg_dlls_per_proc         38.925        49.606          38.841   -> malware
+   handles_key_frac                   0.080         0.071           0.080   -> malware
+   handles.nevent                  2926.000      4322.000        2929.000   -> malware
+ Machine-wide columns carry 51% of this explanation  -> compare with the host's own clean baseline before acting
+ ACTION     : open Tier-1 ticket; analyst checks host (EDR, process list, malfind) before any isolation
+ GROUND TRUTH (for the demo only): Ransomware-Conti (malware)
+ ANALYST VERDICT (auto): malware
+ FEEDBACK LOG: 1 alert(s) reviewed, 0% closed as false alarm (weekly review trigger: confirmed false alarm rate > 0.5% of scanned hosts)

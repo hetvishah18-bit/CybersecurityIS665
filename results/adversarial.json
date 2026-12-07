@@ -189,16 +189,16 @@
         1.0,
         1.0,
         0.9625531914893617,
-        0.8551489361702128,
-        0.8156595744680851,
+        0.9594893617021276,
+        0.9319148936170213,
         0.0
       ],
       "attack_order_top5": [
         "dlllist.avg_dlls_per_proc",
         "pslist.avg_threads",
         "malfind.commitCharge",
-        "handles.nfile",
-        "pslist.nproc"
+        "pslist.nproc",
+        "psxview.not_in_eprocess_pool_false_avg"
       ],
       "defended_clean_false_alarm_rate": 0.00045610034207525655,
       "defended_recall_by_budget": [
@@ -213,8 +213,8 @@
         1.0,
         1.0,
         0.9668085106382979,
-        0.8839148936170212,
-        0.8767659574468085,
+        0.9603404255319149,
+        0.9436595744680851,
         0.00017021276595744682
       ],
       "defended_real_donor_recall_by_budget": [

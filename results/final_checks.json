@@ -1,0 +1,116 @@
+{
+  "locked_test_confusion": {
+    "LogReg": [
+      [
+        4380,
+        5
+      ],
+      [
+        11,
+        4920
+      ]
+    ],
+    "RandomForest": [
+      [
+        4385,
+        0
+      ],
+      [
+        9,
+        4922
+      ]
+    ],
+    "XGBoost": [
+      [
+        4385,
+        0
+      ],
+      [
+        10,
+        4921
+      ]
+    ]
+  },
+  "cost": {
+    "LogReg": {
+      "train_seconds": 0.05,
+      "score_ms_per_dump": 0.0005,
+      "model_size_kb": 3.9
+    },
+    "RandomForest": {
+      "train_seconds": 1.77,
+      "score_ms_per_dump": 0.0055,
+      "model_size_kb": 1272.6
+    },
+    "XGBoost": {
+      "train_seconds": 0.59,
+      "score_ms_per_dump": 0.0008,
+      "model_size_kb": 268.3
+    }
+  },
+  "locked_test_type_confusion_xgboost": [
+    [
+      1019,
+      423,
+      515
+    ],
+    [
+      190,
+      1069,
+      147
+    ],
+    [
+      221,
+      442,
+      905
+    ]
+  ],
+  "type_labels": [
+    "Ransomware",
+    "Spyware",
+    "Trojan"
+  ],
+  "ensemble_defense": {
+    "budgets": [
+      0,
+      1,
+      3,
+      5,
+      10,
+      35
+    ],
+    "recall": {
+      "all_columns_defended": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9969361702127659
+      ],
+      "process_only_defended": [
+        1.0,
+        1.0,
+        0.9955744680851064,
+        0.990468085106383,
+        0.9899574468085106,
+        0.00017021276595744682
+      ],
+      "or_ensemble": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9969361702127659
+      ]
+    },
+    "false_alarm_rate": {
+      "all_columns_defended": 0.0,
+      "process_only_defended": 0.00022805017103762827,
+      "or_ensemble": 0.00022805017103762827
+    },
+    "n_safe_val": 4385,
+    "n_malware_val": 5875
+  }
+}

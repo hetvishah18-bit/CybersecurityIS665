@@ -1,0 +1,21 @@
+
+==========================================================================
+ 6. EXTERNAL IMAGE - Zeus, Windows XP memory dump (outside CIC)
+==========================================================================
+ INPUT CHECK: 9 of 46 columns outside the training range -> DRIFT WARNING
+   handles.ntimer, ldrmodules.not_in_load, ldrmodules.not_in_load_avg, ldrmodules.not_in_init_avg, modules.nmodules, callbacks.ncallbacks ...
+ VERDICT    : ALERT  malware probability 0.9998   (alert cut-off 0.50)
+ TYPE GUESS : Spyware 86%, Ransomware 13%, Trojan 0%   (suggestion only, 62% accurate on new families)
+ WHY (6 stable SHAP columns)        value    safe typical  infected typical  push
+   svc_driver_frac                    0.669         0.628           0.635   -> malware
+   pslist.avg_handlers              246.920       289.620         208.750   -> malware
+   svcscan.nservices                254.000       395.000         389.000   -> malware
+   dlllist.avg_dlls_per_proc         48.783        49.606          38.841   -> safe
+   handles_key_frac                   0.119         0.071           0.080   -> malware
+   handles.nevent                  2049.000      4322.000        2929.000   -> malware
+ Machine-wide columns carry 45% of this explanation
+ ACTION     : open Tier-1 ticket; analyst checks host (EDR, process list, malfind) before any isolation
+ GROUND TRUTH (for the demo only): Zeus (malware)
+ NOTE: alert is right, but driven by XP-vs-Windows-10 differences: low trust, verify on the host
+ ANALYST VERDICT (auto): malware
+ FEEDBACK LOG: 3 alert(s) reviewed, 33% closed as false alarm (weekly review trigger: confirmed false alarm rate > 0.5% of scanned hosts)

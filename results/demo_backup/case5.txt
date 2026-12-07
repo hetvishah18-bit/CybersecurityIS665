@@ -1,0 +1,10 @@
+
+==========================================================================
+ 5. MIMICRY ATTACK - scenario 1's malware copies 5 process columns from a real safe dump
+==========================================================================
+   copied: dlllist.avg_dlls_per_proc, psxview.not_in_deskthrd_false_avg, pslist.avg_handlers, pslist.avg_threads, handles_mutant_frac
+ plain process-only model (no defense)      : 0.0069 missed
+ adversarially trained, all columns         : 1.0000 ALERT
+ adversarially trained, process-only        : 0.8534 ALERT
+ HARDENED OR-ENSEMBLE -> ALERT
+ Report: undefended process-only recall falls to 0.28 at k=5; the ensemble keeps 1.00 up to k=10, 0.957 when all 35 columns are copied.
